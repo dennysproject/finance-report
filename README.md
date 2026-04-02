@@ -9,7 +9,7 @@
 ---
 
 ## 🖼️ Dashboard Preview
-![Executive Financial Dashboard](https://github.com/yourusername/your-repo/blob/main/assets/finance_dashboard.png)
+![Executive Financial Dashboard](https://github.com/dennysproject/finance-report/blob/main/Executive%20Summary%20-%20Finance%20Report.png)
 *Figure 1: Final Interactive Dashboard showing Profitability Trends (2014-2017)*
 
 ---
